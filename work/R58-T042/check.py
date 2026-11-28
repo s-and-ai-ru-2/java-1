@@ -22,7 +22,18 @@ def main() -> int:
         learner = dst / "src/main/java/MicroBlog.java"
         if ref.exists():
             shutil.copy2(ref, learner)
-        # Run Gradle tests in the temporary directory
+                # Copy Gradle wrapper from the repository's exercises folder
+        wrapper_src = Path.cwd() / "exercises" / "gradlew"
+        wrapper_dst = td_path / "gradlew"
+        if wrapper_src.exists():
+            shutil.copy2(wrapper_src, wrapper_dst)
+            wrapper_dst.chmod(0o755)
+        # Copy the wrapper configuration directory
+        wrapper_dir_src = Path.cwd() / "exercises" / "gradle" / "wrapper"
+        wrapper_dir_dst = td_path / "gradle" / "wrapper"
+        if wrapper_dir_src.exists():
+            shutil.copytree(wrapper_dir_src, wrapper_dir_dst, dirs_exist_ok=True)
+        # Run Gradle tests
         result = subprocess.run(["./gradlew", "test"], cwd=td_path, capture_output=True, text=True)
         if result.returncode != 0:
             print("Test run failed", file=sys.stderr)
