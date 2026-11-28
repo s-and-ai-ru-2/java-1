@@ -1,0 +1,160 @@
+{
+  "task": "R58-T041",
+  "exercise": "exercises/practice/kindergarten-garden",
+  "timestamp_utc": "2026-11-28T23:01:37.422067+00:00",
+  "tool_versions": {
+    "python": "3.9.6",
+    "java": "openjdk version \"25.0.4\" 2026-07-21 LTS",
+    "gradle": "Gradle 9.5.0",
+    "configlet": "4.0.3"
+  },
+  "resolved_config_paths": {
+    "solution": [
+      "src/main/java/KindergartenGarden.java"
+    ],
+    "test": [
+      "src/test/java/KindergartenGardenTest.java"
+    ],
+    "example": [
+      ".meta/src/reference/java/KindergartenGarden.java"
+    ]
+  },
+  "learner_stub_status": {
+    "src/main/java/KindergartenGarden.java": "unsolved (throws UnsupportedOperationException)"
+  },
+  "tests_toml_summary": {
+    "before_counts": {
+      "total": 17,
+      "included": 17,
+      "excluded": 0
+    },
+    "after_counts": {
+      "total": 17,
+      "included": 17,
+      "excluded": 0
+    },
+    "rationales": {
+      "1fc316ed-17ab-4fba-88ef-3ae78296b692": {
+        "description": "partial garden -> garden with single student",
+        "included": true,
+        "comment": "Included: covered by KindergartenGardenTest.singleStudent; KindergartenGarden.getPlantsOfStudent indexes directly via Arrays.binarySearch(students, student) * 2 and newRowLocation = garden.indexOf('\\n') + 1, so single-student partial rows work without requiring 12 students."
+      },
+      "acd19dc1-2200-4317-bc2a-08f021276b40": {
+        "description": "partial garden -> different garden with single student",
+        "included": true,
+        "comment": "Included: covered by KindergartenGardenTest.singleStudent2; verifies Plant.getPlant(char) mapping for V/C/R cups on a distinct 2-cup-per-row partial garden."
+      },
+      "c376fcc8-349c-446c-94b0-903947315757": {
+        "description": "partial garden -> garden with two students",
+        "included": true,
+        "comment": "Included: covered by KindergartenGardenTest.twoStudents; verifies that Bob's index from Arrays.binarySearch(students, \"Bob\") * PLANTS_PER_STUDENT_PER_ROW (2) reads cups 2..3 in row 1 and newRowLocation + 2..3 in row 2."
+      }
+    }
+  },
+  "expected_vs_actual": {
+    "expected_included_cases": 17,
+    "actual_executed_cases": 17,
+    "expected_excluded_cases": 0,
+    "actual_skipped_cases": 0,
+    "actual_failures": 0,
+    "actual_errors": 0
+  },
+  "gradle_test_results": {
+    "gradlew_returncode": 0,
+    "total_tests": 17,
+    "executed_tests": 17,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0,
+    "named_cases_verified": {
+      "1fc316ed-17ab-4fba-88ef-3ae78296b692": {
+        "test_method": "singleStudent",
+        "display_name": "garden with single student",
+        "xml_testcase_name": "garden with single student",
+        "status": "passed"
+      },
+      "acd19dc1-2200-4317-bc2a-08f021276b40": {
+        "test_method": "singleStudent2",
+        "display_name": "different garden with single student",
+        "xml_testcase_name": "different garden with single student",
+        "status": "passed"
+      },
+      "c376fcc8-349c-446c-94b0-903947315757": {
+        "test_method": "twoStudents",
+        "display_name": "garden with two students",
+        "xml_testcase_name": "garden with two students",
+        "status": "passed"
+      }
+    },
+    "all_cases": [
+      {
+        "name": "for Harriet",
+        "status": "passed"
+      },
+      {
+        "name": "different garden with single student",
+        "status": "passed"
+      },
+      {
+        "name": "for Charlie",
+        "status": "passed"
+      },
+      {
+        "name": "for Fred",
+        "status": "passed"
+      },
+      {
+        "name": "garden with two students",
+        "status": "passed"
+      },
+      {
+        "name": "garden with single student",
+        "status": "passed"
+      },
+      {
+        "name": "for Ileana",
+        "status": "passed"
+      },
+      {
+        "name": "for Alice, first student's garden",
+        "status": "passed"
+      },
+      {
+        "name": "for Joseph",
+        "status": "passed"
+      },
+      {
+        "name": "for David",
+        "status": "passed"
+      },
+      {
+        "name": "for Ginny",
+        "status": "passed"
+      },
+      {
+        "name": "for Larry, last student's garden",
+        "status": "passed"
+      },
+      {
+        "name": "third student's garden",
+        "status": "passed"
+      },
+      {
+        "name": "for Kincaid, second to last student's garden",
+        "status": "passed"
+      },
+      {
+        "name": "second student's garden",
+        "status": "passed"
+      },
+      {
+        "name": "for Bob, second student's garden",
+        "status": "passed"
+      },
+      {
+        "name": "for Eve",
+        "status": "passed"
+      }
+    ]
+  }
+}

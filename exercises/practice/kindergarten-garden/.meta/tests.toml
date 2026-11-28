@@ -11,12 +11,18 @@
 
 [1fc316ed-17ab-4fba-88ef-3ae78296b692]
 description = "partial garden -> garden with single student"
+# Covered by KindergartenGardenTest.singleStudent ("RC\nGG", "Alice"); indexes row 1 at 0..1 and row 2 at newRowLocation..+1 via Arrays.binarySearch(students, "Alice") * 2 and Plant.getPlant(char).
+comment = "Included: covered by KindergartenGardenTest.singleStudent; KindergartenGarden.getPlantsOfStudent indexes directly via Arrays.binarySearch(students, student) * 2 and newRowLocation = garden.indexOf('\\n') + 1, so single-student partial rows work without requiring 12 students."
 
 [acd19dc1-2200-4317-bc2a-08f021276b40]
 description = "partial garden -> different garden with single student"
+# Covered by KindergartenGardenTest.singleStudent2 ("VC\nRC", "Alice"); verifies Plant.getPlant(char) decoding across a second single-student partial layout.
+comment = "Included: covered by KindergartenGardenTest.singleStudent2; verifies Plant.getPlant(char) mapping for V/C/R cups on a distinct 2-cup-per-row partial garden."
 
 [c376fcc8-349c-446c-94b0-903947315757]
 description = "partial garden -> garden with two students"
+# Covered by KindergartenGardenTest.twoStudents ("VVCG\nVVRC", "Bob"); verifies 2-cups-per-row offset (index 1 * 2 = 2) and second-row offset (newRowLocation + 2 = 7).
+comment = "Included: covered by KindergartenGardenTest.twoStudents; verifies that Bob's index from Arrays.binarySearch(students, \"Bob\") * PLANTS_PER_STUDENT_PER_ROW (2) reads cups 2..3 in row 1 and newRowLocation + 2..3 in row 2."
 
 [2d620f45-9617-4924-9d27-751c80d17db9]
 description = "partial garden -> multiple students for the same garden with three students -> second student's garden"
