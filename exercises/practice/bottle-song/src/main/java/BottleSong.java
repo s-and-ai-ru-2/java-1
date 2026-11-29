@@ -1,7 +1,8 @@
 class BottleSong {
 
-    String recite(int startBottles, int takeDown) {
-        throw new UnsupportedOperationException("Delete this statement and write your own implementation.");
+    java.util.List<String> recite(int startBottles, int takeDown) {
+        // Stub – return an empty list regardless of input.
+        return java.util.Collections.emptyList();
     }
 
 }
