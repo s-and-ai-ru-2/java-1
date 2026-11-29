@@ -11,6 +11,7 @@
 
 [d4ccf8fc-01dc-48c0-a201-4fbeb30f2d03]
 description = "verse -> single verse -> first generic verse"
+comment = "Rationale added for R58‑T045"
 
 [0f0aded3-472a-4c64-b842-18d4f1f5f030]
 description = "verse -> single verse -> last generic verse"
