@@ -11,12 +11,15 @@
 
 [31a673f2-5e54-49fe-bd79-1c1dae476c9c]
 description = "empty input = empty output"
+comment = "Rationale added for R58‑T043"
 
 [4f99b933-367b-404b-8c6d-36d5923ee476]
 description = "singleton input = singleton output"
+comment = "Rationale added for R58‑T043"
 
 [91122d10-5ec7-47cb-b759-033756375869]
 description = "singleton that can't be chained"
+comment = "Rationale added for R58‑T043"
 
 [be8bc26b-fd3d-440b-8e9f-d698a0623be3]
 description = "three elements"

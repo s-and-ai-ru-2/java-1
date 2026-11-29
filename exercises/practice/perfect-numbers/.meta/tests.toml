@@ -11,12 +11,15 @@
 
 [163e8e86-7bfd-4ee2-bd68-d083dc3381a3]
 description = "Perfect numbers -> Smallest perfect number is classified correctly"
+comment = "Rationale added for R58‑T044"
 
 [169a7854-0431-4ae0-9815-c3b6d967436d]
 description = "Perfect numbers -> Medium perfect number is classified correctly"
+comment = "Rationale added for R58‑T044"
 
 [ee3627c4-7b36-4245-ba7c-8727d585f402]
 description = "Perfect numbers -> Large perfect number is classified correctly"
+comment = "Rationale added for R58‑T044"y"
 
 [80ef7cf8-9ea8-49b9-8b2d-d9cb3db3ed7e]
 description = "Abundant numbers -> Smallest abundant number is classified correctly"
