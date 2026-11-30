@@ -1,0 +1,3 @@
+Original reference passed 31/31 tests.
+Mutant rejected by test 'consecutive strikes each get the two roll bonus' with 4 failures.
+R58-T023 check PASSED.

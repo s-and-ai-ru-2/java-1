@@ -1,0 +1,32 @@
+{
+  "task": "R58-T023",
+  "exercise": "exercises/practice/bowling",
+  "timestamp_utc": "2026-11-30T14:39:43.416949+00:00",
+  "status": "PASS",
+  "tool_versions": {
+    "python": "3.9.6",
+    "java": "openjdk version \"17.0.21.0.3\" 2026-10-24",
+    "gradle": "Gradle 9.5.0"
+  },
+  "learner_stub_status": {
+    "src/main/java/BowlingGame.java": "unsolved (throws UnsupportedOperationException)"
+  },
+  "original_run": {
+    "exit_code": 0,
+    "total_tests": 31,
+    "passed": 31,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "mutant_run": {
+    "exit_code": 1,
+    "mutated_file": "Frame.java",
+    "mutation_target": "return next.isStrike() ? nextNext.first : next.second;",
+    "mutation_applied": "return next.second;",
+    "total_failures": 4,
+    "rejecting_test_case": "consecutive strikes each get the two roll bonus",
+    "rejecting_test_uuid": "1635e82b-14ec-4cd1-bce4-4ea14bd13a49",
+    "rejecting_test_method": "consecutiveStrikesEachGetTheTwoRollBonus"
+  }
+}
