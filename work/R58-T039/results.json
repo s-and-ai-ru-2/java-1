@@ -1,0 +1,22 @@
+{
+  "task": "R58-T039",
+  "exercise": "minesweeper",
+  "learner_stub_sha256_initial": "6a70cff726628919b33e484c63f23bbb3471a679ac40b4fb571e4e8d852a8bf3",
+  "learner_stub_sha256_after_real": "6a70cff726628919b33e484c63f23bbb3471a679ac40b4fb571e4e8d852a8bf3",
+  "learner_stub_sha256_after_fail": "6a70cff726628919b33e484c63f23bbb3471a679ac40b4fb571e4e8d852a8bf3",
+  "learner_stub_sha256_after_empty": "6a70cff726628919b33e484c63f23bbb3471a679ac40b4fb571e4e8d852a8bf3",
+  "real_reference": {
+    "returncode": 0,
+    "total": 12,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "executed": 12
+  },
+  "failing_reference_returncode": 1,
+  "empty_selection_returncode": 1,
+  "tool_versions": {
+    "python": "3.9.6",
+    "java": "openjdk version \"21.0.13.1\" 2026-11-17"
+  }
+}
