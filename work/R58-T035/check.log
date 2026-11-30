@@ -1,0 +1,37 @@
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :compileTestJava
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :test
+
+StrainTest > keepStrings PASSED
+
+StrainTest > emptyKeep PASSED
+
+StrainTest > discardNeitherFirstNorLast PASSED
+
+StrainTest > keepFirstAndLast PASSED
+
+StrainTest > discardFirstAndLast PASSED
+
+StrainTest > discardNothing PASSED
+
+StrainTest > keepArrays PASSED
+
+StrainTest > discardStrings PASSED
+
+StrainTest > keepEverything PASSED
+
+StrainTest > discardArrays PASSED
+
+StrainTest > keepNeitherFirstNorLast PASSED
+
+StrainTest > emptyDiscard PASSED
+
+BUILD SUCCESSFUL in 523ms
+3 actionable tasks: 3 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.0/userguide/configuration_cache_enabling.html
+

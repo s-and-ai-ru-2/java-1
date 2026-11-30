@@ -1,0 +1,17 @@
+{
+  "exercise": "strain",
+  "task": "R58-T035",
+  "status": "PASS",
+  "named_cases": [
+    "keepEverything",
+    "keepFirstAndLast",
+    "keepNeitherFirstNorLast"
+  ],
+  "test_counts": {
+    "tests": 12,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "complexity": "O(N) time, O(K) auxiliary space"
+}

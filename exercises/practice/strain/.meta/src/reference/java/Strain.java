@@ -4,6 +4,13 @@ import java.util.function.Predicate;
 
 public class Strain {
 
+    /**
+     * Complexity Invariant:
+     * Time Complexity: O(N) where N = collection.size(). The predicate is evaluated
+     * exactly once per element in sequential iteration order.
+     * Space Complexity: O(K) auxiliary space where K <= N is the number of elements
+     * satisfying the predicate retained in the returned ArrayList.
+     */
     public static <T> List<T> keep(List<T> collection, Predicate<T> predicate) {
         return filter(collection, predicate);
     }
