@@ -1,0 +1,39 @@
+{
+  "task": "R58-T038",
+  "exercise": "sum-of-multiples",
+  "learner_stub_sha256": "d139f83c4fedb3b1ac024dc05baccc8e49e168715c73aa7075b3f26105aca199",
+  "real_config_check": {
+    "returncode": 0,
+    "stdout": "PASS: all declared paths in /Users/harshit1/Downloads/dist 2/S&Ai/java-1/exercises/practice/sum-of-multiples/.meta/config.json resolved inside /Users/harshit1/Downloads/dist 2/S&Ai/java-1/exercises/practice/sum-of-multiples\n  solution: /Users/harshit1/Downloads/dist 2/S&Ai/java-1/exercises/practice/sum-of-multiples/src/main/java/SumOfMultiples.java\n  test: /Users/harshit1/Downloads/dist 2/S&Ai/java-1/exercises/practice/sum-of-multiples/src/test/java/SumOfMultiplesTest.java\n  example: /Users/harshit1/Downloads/dist 2/S&Ai/java-1/exercises/practice/sum-of-multiples/.meta/src/reference/java/SumOfMultiples.java\n  invalidator: /Users/harshit1/Downloads/dist 2/S&Ai/java-1/exercises/practice/sum-of-multiples/build.gradle",
+    "stderr": ""
+  },
+  "invalid_fixtures": {
+    "missing_reference": {
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "FAIL: missing-example: .meta/src/reference/java/DoesNotExist.java"
+    },
+    "missing_test": {
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "FAIL: missing-test: src/test/java/MissingTest.java"
+    },
+    "outside_exercise": {
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "FAIL: outside-exercise: solution -> ../outside/SumOfMultiples.java"
+    }
+  },
+  "reference_tests": {
+    "returncode": 0,
+    "total": 16,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "executed": 16
+  },
+  "tool_versions": {
+    "python": "3.9.6",
+    "java": "openjdk version \"21.0.13.1\" 2026-11-17"
+  }
+}
