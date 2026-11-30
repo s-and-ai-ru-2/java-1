@@ -1,0 +1,8 @@
+{
+  "exercise": "gigasecond",
+  "task": "R58-T033",
+  "status": "PASS",
+  "original_returncode": 0,
+  "mutant_returncode": 1,
+  "rejecting_test": "modernTime"
+}
