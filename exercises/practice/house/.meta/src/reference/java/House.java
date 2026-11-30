@@ -28,25 +28,33 @@ class House {
         "belonged to"
     };
 
+    // Invariant: The cumulative rhyme begins with the subject introduced in the current verse
+    // (at index verseNumber - 1), followed by preceding subjects and their connecting actions
+    // chained in reverse order down to the foundation ("house that Jack built." at index 0).
     String verse(int verseNumber) {
-        StringBuilder verse = new StringBuilder();
-        verse.append("This is the " + CHARACTERS[verseNumber - 1]);
+        int subjectIndex = verseNumber - 1;
+        StringBuilder verseBuilder = new StringBuilder();
+        verseBuilder.append("This is the ").append(CHARACTERS[subjectIndex]);
 
-        for (int i = verseNumber - 2; i >= 0; i--) {
-            verse.append(" that " + ACTIONS[i] + " the " + CHARACTERS[i]);
+        for (int clauseIndex = subjectIndex - 1; clauseIndex >= 0; clauseIndex--) {
+            verseBuilder.append(" that ")
+                        .append(ACTIONS[clauseIndex])
+                        .append(" the ")
+                        .append(CHARACTERS[clauseIndex]);
         }
 
-        return verse.toString();
+        return verseBuilder.toString();
     }
 
     String verses(int startVerse, int endVerse) {
-        String[] verses = new String[endVerse - startVerse + 1];
+        int verseCount = endVerse - startVerse + 1;
+        String[] renderedVerses = new String[verseCount];
 
-        for (int i = startVerse; i <= endVerse; i++) {
-            verses[i - startVerse] = verse(i);
+        for (int currentVerse = startVerse; currentVerse <= endVerse; currentVerse++) {
+            renderedVerses[currentVerse - startVerse] = verse(currentVerse);
         }
 
-        return String.join("\n", verses);
+        return String.join("\n", renderedVerses);
     }
 
     String sing() {

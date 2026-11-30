@@ -1,0 +1,42 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :compileTestJava
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :test
+
+HouseTest > verse one - the house that jack built PASSED
+
+HouseTest > verse six - the cow with the crumpled horn PASSED
+
+HouseTest > verse two - the malt that lay PASSED
+
+HouseTest > verse five - the dog that worried PASSED
+
+HouseTest > verse four - the cat that killed PASSED
+
+HouseTest > verse nine - the priest all shaven and shorn PASSED
+
+HouseTest > verse eight - the man all tattered and torn PASSED
+
+HouseTest > verse seven - the maiden all forlorn PASSED
+
+HouseTest > verse three - the rat that ate PASSED
+
+HouseTest > full rhyme PASSED
+
+HouseTest > verse 10 - the rooster that crowed in the morn PASSED
+
+HouseTest > verse 11 - the farmer sowing his corn PASSED
+
+HouseTest > verse 12 - the horse and the hound and the horn PASSED
+
+HouseTest > multiple verses PASSED
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.0/userguide/configuration_cache_enabling.html
