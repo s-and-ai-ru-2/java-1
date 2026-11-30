@@ -49,24 +49,28 @@ class ListOps {
         return result;
     }
 
-    static <T, U> U foldLeft(final List<T> list, final U initial, final BiFunction<U, T, U> f) {
-        U acc = initial;
+    // Invariant: Fold left processes elements in forward sequential order (from index 0 to size - 1),
+    // iteratively accumulating intermediate state using the binary accumulator function.
+    static <T, U> U foldLeft(final List<T> list, final U initial, final BiFunction<U, T, U> accumulatorFunction) {
+        U accumulator = initial;
 
         for (T item : list) {
-            acc = f.apply(acc, item);
+            accumulator = accumulatorFunction.apply(accumulator, item);
         }
 
-        return acc;
+        return accumulator;
     }
 
-    static <T, U> U foldRight(final List<T> list, final U initial, final BiFunction<T, U, U> f) {
-        U acc = initial;
+    // Invariant: Fold right processes elements in reverse sequential order (from index size - 1 down to 0),
+    // applying the element to the accumulator to guarantee right-associative evaluation.
+    static <T, U> U foldRight(final List<T> list, final U initial, final BiFunction<T, U, U> accumulatorFunction) {
+        U accumulator = initial;
 
         for (int i = list.size() - 1; i >= 0; i--) {
-            acc = f.apply(list.get(i), acc);
+            accumulator = accumulatorFunction.apply(list.get(i), accumulator);
         }
 
-        return acc;
+        return accumulator;
     }
 
     private ListOps() {
