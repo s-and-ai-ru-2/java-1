@@ -1,0 +1,23 @@
+[1] Normal Enabled Test Suite (unmodified PokerTest.java):
+Gradle return code: 0
+Total tests in suite: 37
+Executed tests: 1
+Passed tests: 1
+Failed tests: 0
+Errored tests: 0
+Skipped tests (@Disabled in PokerTest.java): 36
+
+[2] Additional Isolated Full-Suite Check (temp copy with @Disabled removed):
+Gradle return code: 0
+Total tests in suite: 37
+Executed tests: 37
+Passed tests: 37
+Failed tests: 0
+Errored tests: 0
+Skipped tests: 0
+
+Micro-example assertions:
+PASS: normal micro-example output matches expected output
+PASS: pitfall micro-example output matches expected output
+PASS: hints.md contains exact normal micro-example output
+PASS: hints.md contains exact pitfall micro-example output

@@ -1,0 +1,9 @@
+1. Reference verification:
+   Exercise: exercises/practice/poker
+   Config: exercises/practice/poker/.meta/config.json
+   Substituted reference: .meta/src/reference/java/Poker.java -> src/main/java/Poker.java (in temp copy)
+   Command: ./gradlew test
+
+2. Micro-example verification:
+   Source: work/R58-T047/PokerLanguageExample.java
+   Modes executed: normal, pitfall

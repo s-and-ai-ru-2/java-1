@@ -1,0 +1,8 @@
+[Normal Case Actual Output]
+Initial bestHands: [4D 5S 6S 8D 3C]
+After set(0, ...): [3S 4S 5D 6H JH]
+After add(...): [3S 4S 5D 6H JH, 3H 4H 5C 6C JD]
+
+[Contrasting Pitfall Actual Output]
+Calling add() on Arrays.asList(...) threw: java.lang.UnsupportedOperationException
+Calling set() on Collections.singletonList(...) threw: java.lang.UnsupportedOperationException

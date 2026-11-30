@@ -1,0 +1,92 @@
+Return code: 0
+
+=== STDOUT ===
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :compileTestJava
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :test
+
+PokerTest > straight flush beats four of a kind SKIPPED
+
+PokerTest > both hands have two pairs, highest ranked pair wins SKIPPED
+
+PokerTest > a straight beats three of a kind SKIPPED
+
+PokerTest > a tie has multiple winners SKIPPED
+
+PokerTest > both hands have four of a kind, tie goes to high quad SKIPPED
+
+PokerTest > single hand always wins PASSED
+
+PokerTest > both hands have two identically ranked pairs, tie goes to remaining card (kicker) SKIPPED
+
+PokerTest > aces cannot be in the middle of a straight flush (Q K A 2 3) SKIPPED
+
+PokerTest > both hands have a straight flush, tie goes to highest-ranked card SKIPPED
+
+PokerTest > aces can start a straight flush (A 2 3 4 5) SKIPPED
+
+PokerTest > both hands have a flush, tie goes to high card, down to the last one if necessary SKIPPED
+
+PokerTest > full house beats a flush SKIPPED
+
+PokerTest > highest card out of all hands wins SKIPPED
+
+PokerTest > four of a kind beats a full house SKIPPED
+
+PokerTest > two pairs beats one pair SKIPPED
+
+PokerTest > both hands with a straight, tie goes to highest ranked card SKIPPED
+
+PokerTest > both hands have three of a kind, tie goes to highest ranked triplet SKIPPED
+
+PokerTest > flush beats a straight SKIPPED
+
+PokerTest > two pairs first ranked by largest pair SKIPPED
+
+PokerTest > one pair beats high card SKIPPED
+
+PokerTest > both hands have two pairs, with the same highest ranked pair, tie goes to low pair SKIPPED
+
+PokerTest > multiple hands with the same high cards, tie compares next highest ranked, down to last card SKIPPED
+
+PokerTest > aces can end a straight flush (10 J Q K A) SKIPPED
+
+PokerTest > winning high card hand also has the lowest card SKIPPED
+
+PokerTest > three of a kind beats two pair SKIPPED
+
+PokerTest > aces can end a straight (10 J Q K A) SKIPPED
+
+PokerTest > with multiple decks, both hands with identical four of a kind, tie determined by kicker SKIPPED
+
+PokerTest > with multiple decks, two players can have same three of a kind, ties go to highest remaining cards SKIPPED
+
+PokerTest > both hands have two pairs that add to the same value, win goes to highest pair SKIPPED
+
+PokerTest > aces can start a straight (A 2 3 4 5) SKIPPED
+
+PokerTest > aces cannot be in the middle of a straight (Q K A 2 3) SKIPPED
+
+PokerTest > with multiple decks, both hands have a full house with the same triplet, tie goes to the pair SKIPPED
+
+PokerTest > both hands have a full house, tie goes to highest-ranked triplet SKIPPED
+
+PokerTest > highest pair wins SKIPPED
+
+PokerTest > even though an ace is usually high, a 5-high straight is the lowest-scoring straight SKIPPED
+
+PokerTest > both hands have the same pair, high card wins SKIPPED
+
+PokerTest > even though an ace is usually high, a 5-high straight flush is the lowest-scoring straight flush SKIPPED
+
+BUILD SUCCESSFUL in 647ms
+3 actionable tasks: 3 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.0/userguide/configuration_cache_enabling.html
+
+=== STDERR ===
+

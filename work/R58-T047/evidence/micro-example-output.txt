@@ -1,0 +1,14 @@
+[Normal Case]
+Initial bestHands: [4D 5S 6S 8D 3C]
+After set(0, ...): [3S 4S 5D 6H JH]
+After add(...): [3S 4S 5D 6H JH, 3H 4H 5C 6C JD]
+
+[Contrasting Pitfall]
+Calling add() on Arrays.asList(...) threw: java.lang.UnsupportedOperationException
+Calling set() on Collections.singletonList(...) threw: java.lang.UnsupportedOperationException
+
+[Assertions]
+PASS: normal micro-example output matches expected output
+PASS: pitfall micro-example output matches expected output
+PASS: hints.md contains exact normal micro-example output
+PASS: hints.md contains exact pitfall micro-example output
