@@ -1,0 +1,85 @@
+{
+  "task": "R58-T040",
+  "exercise": "pangram",
+  "learner_stub_sha256": "3dfeed1f3ea57ceaafad542e59398009fcab4ac000f6fd0a7073591a87a5765e",
+  "reference_tests": {
+    "returncode": 0,
+    "total": 10,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "executed": 10,
+    "cases": [
+      {
+        "name": "perfect lower case",
+        "status": "passed"
+      },
+      {
+        "name": "with numbers",
+        "status": "passed"
+      },
+      {
+        "name": "with underscores",
+        "status": "passed"
+      },
+      {
+        "name": "only lower case",
+        "status": "passed"
+      },
+      {
+        "name": "missing the letter 'x'",
+        "status": "passed"
+      },
+      {
+        "name": "missing the letter 'h'",
+        "status": "passed"
+      },
+      {
+        "name": "missing letters replaced by numbers",
+        "status": "passed"
+      },
+      {
+        "name": "empty sentence",
+        "status": "passed"
+      },
+      {
+        "name": "mixed case and punctuation",
+        "status": "passed"
+      },
+      {
+        "name": "case insensitive",
+        "status": "passed"
+      }
+    ]
+  },
+  "decision_table_verified": [
+    {
+      "display_name": "empty sentence",
+      "expected": "false"
+    },
+    {
+      "display_name": "with underscores",
+      "expected": "true"
+    },
+    {
+      "display_name": "with numbers",
+      "expected": "true"
+    },
+    {
+      "display_name": "missing letters replaced by numbers",
+      "expected": "false"
+    },
+    {
+      "display_name": "mixed case and punctuation",
+      "expected": "true"
+    },
+    {
+      "display_name": "case insensitive",
+      "expected": "false"
+    }
+  ],
+  "tool_versions": {
+    "python": "3.9.6",
+    "java": "openjdk version \"21.0.13.1\" 2026-11-17"
+  }
+}
