@@ -1,0 +1,59 @@
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :compileTestJava
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :test
+
+ListOpsTest > empty list PASSED
+
+ListOpsTest > direction dependent function applied to non-empty list PASSED
+
+ListOpsTest > non-empty list PASSED
+
+ListOpsTest > empty list PASSED
+
+ListOpsTest > non-empty list PASSED
+
+ListOpsTest > empty list PASSED
+
+ListOpsTest > empty list PASSED
+
+ListOpsTest > empty list to list PASSED
+
+ListOpsTest > list of nested lists PASSED
+
+ListOpsTest > direction independent function applied to non-empty list PASSED
+
+ListOpsTest > empty lists PASSED
+
+ListOpsTest > direction independent function applied to non-empty list PASSED
+
+ListOpsTest > non-empty list PASSED
+
+ListOpsTest > empty list PASSED
+
+ListOpsTest > empty list PASSED
+
+ListOpsTest > non-empty lists PASSED
+
+ListOpsTest > direction dependent function applied to non-empty list PASSED
+
+ListOpsTest > list of lists is not flattened PASSED
+
+ListOpsTest > non-empty even-length list PASSED
+
+ListOpsTest > reverse the elements of the list -> non-empty odd-length list PASSED
+
+ListOpsTest > empty list PASSED
+
+ListOpsTest > list of lists PASSED
+
+ListOpsTest > list to empty list PASSED
+
+BUILD SUCCESSFUL in 699ms
+3 actionable tasks: 3 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.0/userguide/configuration_cache_enabling.html
+
