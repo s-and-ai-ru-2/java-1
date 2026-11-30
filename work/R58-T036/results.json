@@ -1,0 +1,129 @@
+{
+  "task": "R58-T036",
+  "exercise": "crypto-square",
+  "learner_stub_sha256": "841ab93d946a9a466975057d8b8c2ae81f4f8330d5d90afc20db90bc7a63f5e8",
+  "reference": {
+    "returncode": 0,
+    "total": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "executed": 8,
+    "cases": [
+      {
+        "name": "Remove punctuation",
+        "status": "passed"
+      },
+      {
+        "name": "empty plaintext results in an empty ciphertext",
+        "status": "passed"
+      },
+      {
+        "name": "54 character plaintext results in 8 chunks, the last two with trailing spaces",
+        "status": "passed"
+      },
+      {
+        "name": "normalization results in empty plaintext",
+        "status": "passed"
+      },
+      {
+        "name": "9 character plaintext results in 3 chunks of 3 characters",
+        "status": "passed"
+      },
+      {
+        "name": "Remove spaces",
+        "status": "passed"
+      },
+      {
+        "name": "Lowercase",
+        "status": "passed"
+      },
+      {
+        "name": "8 character plaintext results in 3 chunks, the last one with a trailing space",
+        "status": "passed"
+      }
+    ],
+    "stdout_tail": [
+      "CryptoSquareTest > 54 character plaintext results in 8 chunks, the last two with trailing spaces PASSED",
+      "",
+      "CryptoSquareTest > normalization results in empty plaintext PASSED",
+      "",
+      "CryptoSquareTest > 9 character plaintext results in 3 chunks of 3 characters PASSED",
+      "",
+      "CryptoSquareTest > Remove spaces PASSED",
+      "",
+      "CryptoSquareTest > Lowercase PASSED",
+      "",
+      "CryptoSquareTest > 8 character plaintext results in 3 chunks, the last one with a trailing space PASSED",
+      "",
+      "BUILD SUCCESSFUL in 23s",
+      "3 actionable tasks: 3 executed",
+      "Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.0/userguide/configuration_cache_enabling.html"
+    ],
+    "stderr_tail": []
+  },
+  "alternative": {
+    "returncode": 0,
+    "total": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "executed": 8,
+    "cases": [
+      {
+        "name": "Remove punctuation",
+        "status": "passed"
+      },
+      {
+        "name": "empty plaintext results in an empty ciphertext",
+        "status": "passed"
+      },
+      {
+        "name": "54 character plaintext results in 8 chunks, the last two with trailing spaces",
+        "status": "passed"
+      },
+      {
+        "name": "normalization results in empty plaintext",
+        "status": "passed"
+      },
+      {
+        "name": "9 character plaintext results in 3 chunks of 3 characters",
+        "status": "passed"
+      },
+      {
+        "name": "Remove spaces",
+        "status": "passed"
+      },
+      {
+        "name": "Lowercase",
+        "status": "passed"
+      },
+      {
+        "name": "8 character plaintext results in 3 chunks, the last one with a trailing space",
+        "status": "passed"
+      }
+    ],
+    "stdout_tail": [
+      "CryptoSquareTest > 54 character plaintext results in 8 chunks, the last two with trailing spaces PASSED",
+      "",
+      "CryptoSquareTest > normalization results in empty plaintext PASSED",
+      "",
+      "CryptoSquareTest > 9 character plaintext results in 3 chunks of 3 characters PASSED",
+      "",
+      "CryptoSquareTest > Remove spaces PASSED",
+      "",
+      "CryptoSquareTest > Lowercase PASSED",
+      "",
+      "CryptoSquareTest > 8 character plaintext results in 3 chunks, the last one with a trailing space PASSED",
+      "",
+      "BUILD SUCCESSFUL in 2s",
+      "3 actionable tasks: 3 executed",
+      "Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.0/userguide/configuration_cache_enabling.html"
+    ],
+    "stderr_tail": []
+  },
+  "tool_versions": {
+    "python": "3.9.6",
+    "java": "openjdk version \"21.0.13.1\" 2026-11-17"
+  }
+}
