@@ -1,0 +1,55 @@
+Command: ./gradlew test --no-daemon (in temporary copy)
+Return code: 0
+
+STDOUT:
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :compileTestJava
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :test
+
+BafflingBirthdaysTest > two birthdates with same month and day, but different year SKIPPED
+
+BafflingBirthdaysTest > estimated probability of at least one shared birthday case among ten people SKIPPED
+
+BafflingBirthdaysTest > two birthdates with same year, but different month and day SKIPPED
+
+BafflingBirthdaysTest > one birthdate PASSED
+
+BafflingBirthdaysTest > estimated probability of at least one shared birthday case among twenty-three people SKIPPED
+
+BafflingBirthdaysTest > months are random SKIPPED
+
+BafflingBirthdaysTest > years are not leap years SKIPPED
+
+BafflingBirthdaysTest > days are random SKIPPED
+
+BafflingBirthdaysTest > multiple birthdates without shared birthday SKIPPED
+
+BafflingBirthdaysTest > two birthdates with same year, month, and day SKIPPED
+
+BafflingBirthdaysTest > multiple birthdates with one shared birthday SKIPPED
+
+BafflingBirthdaysTest > multiple birthdates with more than one shared birthday SKIPPED
+
+BafflingBirthdaysTest > two birthdates with same year and month, but different day SKIPPED
+
+BafflingBirthdaysTest > two birthdates with different year, month, and day SKIPPED
+
+BafflingBirthdaysTest > estimated probability of at least one shared birthday case for one person SKIPPED
+
+BafflingBirthdaysTest > generate requested number of birthdates SKIPPED
+
+BafflingBirthdaysTest > estimated probability of at least one shared birthday case among seventy people SKIPPED
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.0/userguide/configuration_cache_enabling.html
+
+STDERR:
+

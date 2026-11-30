@@ -1,0 +1,29 @@
+Expected Results for R58-T048 (Baffling Birthdays: Metadata & Path Validation)
+
+1. Reusable checker (`python3 tools/course_checks/r58-t048.py`):
+   - Return code: 0
+   - Real `.meta/config.json` roles (`solution`, `test`, `example`, `invalidator`) all resolve inside `exercises/practice/baffling-birthdays` to existing regular files.
+   - `files.test` includes `src/test/java/BafflingBirthdaysTest.java`.
+   - `files.example` includes `.meta/src/reference/java/BafflingBirthdays.java`.
+   - `files.solution` includes `src/main/java/BafflingBirthdays.java`.
+
+2. Invalid metadata fixtures (via `tools/course_checks/r58-t048.py --skip-fixtures`):
+   - Fixture 1 (missing reference): return code != 0, error category `missing_file`, role `example`.
+   - Fixture 2 (missing test): return code != 0, error category `missing_file`, role `test`.
+   - Fixture 3 (outside-exercise path `../outside.java`): return code != 0, error category `path_traversal` or `outside_exercise`, role `solution`.
+
+3. Reference-based Gradle execution in temporary directory (`./gradlew test`):
+   - Return code: 0
+   - JUnit XML report present under `build/test-results/test/TEST-BafflingBirthdaysTest.xml`.
+   - Total tests: 17
+   - Executed tests: 1 (> 0)
+   - Passed tests: 1
+   - Failed tests: 0
+   - Errors: 0
+   - Skipped tests: 16 (`@Disabled("Remove to run test")` in `BafflingBirthdaysTest.java`)
+
+4. Working-tree preservation:
+   - `exercises/practice/baffling-birthdays/src/main/java/BafflingBirthdays.java` unchanged.
+   - `exercises/practice/baffling-birthdays/src/test/java/BafflingBirthdaysTest.java` unchanged.
+   - `exercises/practice/baffling-birthdays/.meta/src/reference/java/BafflingBirthdays.java` unchanged.
+   - `exercises/practice/baffling-birthdays/.meta/config.json` unchanged.

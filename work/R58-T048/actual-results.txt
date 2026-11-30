@@ -1,0 +1,9 @@
+Actual Results for R58-T048
+
+1. Reusable checker return code: 0
+2. Real config check return code: 0
+3. Invalid fixtures: all 3 returned non-zero with expected error categories and roles.
+4. Reference-based Gradle run return code: 0
+5. JUnit XML counts (default): total=17, executed=1, passed=1, failed=0, errors=0, skipped=16
+6. Working-tree preservation: exercises/practice/baffling-birthdays git status is clean.
+7. Overall verdict: ALL ASSERTIONS PASSED

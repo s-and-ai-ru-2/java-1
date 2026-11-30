@@ -1,0 +1,16 @@
+Command: /Library/Developer/CommandLineTools/usr/bin/python3 /Users/akshatsharma/.gemini/antigravity/scratch/java-1/tools/course_checks/r58-t048.py --skip-fixtures
+Return code: 0
+
+STDOUT:
+Repository root: /Users/akshatsharma/.gemini/antigravity/scratch/java-1
+Exercise dir:    /Users/akshatsharma/.gemini/antigravity/scratch/java-1/exercises/practice/baffling-birthdays
+Config file:     /Users/akshatsharma/.gemini/antigravity/scratch/java-1/exercises/practice/baffling-birthdays/.meta/config.json
+[PASS] role=solution path=src/main/java/BafflingBirthdays.java -> /Users/akshatsharma/.gemini/antigravity/scratch/java-1/exercises/practice/baffling-birthdays/src/main/java/BafflingBirthdays.java
+[PASS] role=test path=src/test/java/BafflingBirthdaysTest.java -> /Users/akshatsharma/.gemini/antigravity/scratch/java-1/exercises/practice/baffling-birthdays/src/test/java/BafflingBirthdaysTest.java
+[PASS] role=example path=.meta/src/reference/java/BafflingBirthdays.java -> /Users/akshatsharma/.gemini/antigravity/scratch/java-1/exercises/practice/baffling-birthdays/.meta/src/reference/java/BafflingBirthdays.java
+[PASS] role=invalidator path=build.gradle -> /Users/akshatsharma/.gemini/antigravity/scratch/java-1/exercises/practice/baffling-birthdays/build.gradle
+[INFO] Role relationship: files.solution points to the learner stub (src/main/java/BafflingBirthdays.java), files.test points to the test suite (src/test/java/BafflingBirthdaysTest.java), and files.example points to the maintained reference (.meta/src/reference/java/BafflingBirthdays.java).
+ALL CHECKS PASSED
+
+STDERR:
+

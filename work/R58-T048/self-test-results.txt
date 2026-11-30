@@ -1,0 +1,19 @@
+=== Case A: Broken reference ===
+Return code: 1
+STDERR:
+[FAIL] Gradle test failed in scratch copy (rc=1)
+
+=== Case B: Zero-test run ===
+Return code: 1
+STDERR:
+[FAIL] Zero tests discovered or executed: {'total': 0, 'executed': 0, 'passed': 0, 'failed': 0, 'errors': 0, 'skipped': 0}
+
+=== Case C: Non-zero Gradle exit (compile error) ===
+Return code: 1
+STDERR:
+[FAIL] Gradle test failed in scratch copy (rc=1)
+
+=== Case D: Missing JUnit report directory ===
+Return code: 1
+STDERR:
+[FAIL] JUnit report directory missing: /var/folders/9k/6lfnw65n03x8s31tm8zff6rr0000gn/T/r58_t048_selftest_ntw14xhj/case_d_missing_reports

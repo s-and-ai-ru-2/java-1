@@ -1,0 +1,8 @@
+1. python3 tools/course_checks/r58-t048.py
+2. python3 tools/course_checks/r58-t048.py --skip-fixtures
+3. Invalid fixture 1: missing reference (.meta/src/reference/java/MissingReference.java)
+4. Invalid fixture 2: missing test (src/test/java/MissingTest.java)
+5. Invalid fixture 3: outside-exercise path (../outside.java)
+6. Default run: temporary copy ./gradlew test --no-daemon with files.example[0] copied over files.solution[0]
+7. Full-suite run (--include-disabled): separate temporary copy with @Disabled stripped
+8. Failure self-tests (--self-test): 4 scratch failure cases

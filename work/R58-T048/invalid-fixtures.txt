@@ -1,0 +1,17 @@
+=== Fixture: missing_reference ===
+Return code: 1
+Expected tokens: category=missing_file, role=example
+STDERR:
+[FAIL] category=missing_file role=example path=.meta/src/reference/java/MissingReference.java: Role 'example' path '.meta/src/reference/java/MissingReference.java' does not exist at /private/var/folders/9k/6lfnw65n03x8s31tm8zff6rr0000gn/T/r58_t048_check_fixtures_71sxa6qu/missing_reference/baffling-birthdays/.meta/src/reference/java/MissingReference.java
+
+=== Fixture: missing_test ===
+Return code: 1
+Expected tokens: category=missing_file, role=test
+STDERR:
+[FAIL] category=missing_file role=test path=src/test/java/MissingTest.java: Role 'test' path 'src/test/java/MissingTest.java' does not exist at /private/var/folders/9k/6lfnw65n03x8s31tm8zff6rr0000gn/T/r58_t048_check_fixtures_71sxa6qu/missing_test/baffling-birthdays/src/test/java/MissingTest.java
+
+=== Fixture: outside_exercise ===
+Return code: 1
+Expected tokens: category=path_traversal, role=solution
+STDERR:
+[FAIL] category=path_traversal role=solution path=../outside.java: Role 'solution' path '../outside.java' contains parent traversal ('..')

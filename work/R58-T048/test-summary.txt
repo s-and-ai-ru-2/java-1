@@ -1,0 +1,17 @@
+[Default run (unmodified BafflingBirthdaysTest.java)]
+Total tests:    17
+Executed tests: 1
+Passed tests:   1
+Failed tests:   0
+Errors:         0
+Skipped tests:  16
+Gradle rc:      0
+
+[Full-suite run (--include-disabled)]
+Total tests:    17
+Executed tests: 17
+Passed tests:   17
+Failed tests:   0
+Errors:         0
+Skipped tests:  0
+Gradle rc:      0

@@ -1,0 +1,75 @@
+Command: ./gradlew test --no-daemon (in separate temporary copy with @Disabled stripped)
+Return code: 0
+Counts: total=17, executed=17, passed=17, failed=0, errors=0, skipped=0
+
+Executed tests (17):
+  - two birthdates with same month and day, but different year
+  - estimated probability of at least one shared birthday case among ten people
+  - two birthdates with same year, but different month and day
+  - one birthdate
+  - estimated probability of at least one shared birthday case among twenty-three people
+  - months are random
+  - years are not leap years
+  - days are random
+  - multiple birthdates without shared birthday
+  - two birthdates with same year, month, and day
+  - multiple birthdates with one shared birthday
+  - multiple birthdates with more than one shared birthday
+  - two birthdates with same year and month, but different day
+  - two birthdates with different year, month, and day
+  - estimated probability of at least one shared birthday case for one person
+  - generate requested number of birthdates
+  - estimated probability of at least one shared birthday case among seventy people
+
+STDOUT:
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :compileTestJava
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :test
+
+BafflingBirthdaysTest > two birthdates with same month and day, but different year PASSED
+
+BafflingBirthdaysTest > estimated probability of at least one shared birthday case among ten people PASSED
+
+BafflingBirthdaysTest > two birthdates with same year, but different month and day PASSED
+
+BafflingBirthdaysTest > one birthdate PASSED
+
+BafflingBirthdaysTest > estimated probability of at least one shared birthday case among twenty-three people PASSED
+
+BafflingBirthdaysTest > months are random PASSED
+
+BafflingBirthdaysTest > years are not leap years PASSED
+
+BafflingBirthdaysTest > days are random PASSED
+
+BafflingBirthdaysTest > multiple birthdates without shared birthday PASSED
+
+BafflingBirthdaysTest > two birthdates with same year, month, and day PASSED
+
+BafflingBirthdaysTest > multiple birthdates with one shared birthday PASSED
+
+BafflingBirthdaysTest > multiple birthdates with more than one shared birthday PASSED
+
+BafflingBirthdaysTest > two birthdates with same year and month, but different day PASSED
+
+BafflingBirthdaysTest > two birthdates with different year, month, and day PASSED
+
+BafflingBirthdaysTest > estimated probability of at least one shared birthday case for one person PASSED
+
+BafflingBirthdaysTest > generate requested number of birthdates PASSED
+
+BafflingBirthdaysTest > estimated probability of at least one shared birthday case among seventy people PASSED
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.0/userguide/configuration_cache_enabling.html
+
+STDERR:
+
