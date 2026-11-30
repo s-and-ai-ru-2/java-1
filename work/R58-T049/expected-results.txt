@@ -1,0 +1,25 @@
+{
+  "real_reference": {
+    "returncode": 0,
+    "total": 1,
+    "executed": 1,
+    "passed": 1,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "failing_reference": {
+    "returncode_nonzero": true,
+    "failed_count": 1
+  },
+  "empty_test_selection": {
+    "returncode_nonzero": true,
+    "zero_tests_detected": true
+  },
+  "interrupted_run": {
+    "returncode_nonzero": true,
+    "temp_cleaned": true
+  },
+  "hashes_unchanged": true,
+  "cleanup_verified": true
+}

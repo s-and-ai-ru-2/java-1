@@ -1,0 +1,7 @@
+Overall status: PASS
+Scenario A (Real reference): rc=0 counts={'returncode': 0, 'total': 1, 'executed': 1, 'passed': 1, 'failed': 0, 'errors': 0, 'skipped': 0}
+Scenario B (Failing reference): {'returncode': 1, 'returncode_nonzero': True, 'failed_count_1_detected': True}
+Scenario C (Empty test selection): {'returncode': 1, 'returncode_nonzero': True, 'zero_tests_detected': True}
+Scenario D (Interrupted run): {'returncode': 130, 'returncode_nonzero': True, 'saw_temp_dir': True, 'temp_cleaned': True}
+Hashes unchanged: True
+Cleanup verified: True

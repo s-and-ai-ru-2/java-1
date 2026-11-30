@@ -1,0 +1,53 @@
+Temporary wrong reference:
+class Greeter {
+
+    String getGreeting() {
+        return "Hello, Wrong World!";
+    }
+
+}
+
+Command: /Library/Developer/CommandLineTools/usr/bin/python3 /Users/akshatsharma/.gemini/antigravity/scratch/java-1/tools/course_checks/r58-t049.py --reference-override /var/folders/9k/6lfnw65n03x8s31tm8zff6rr0000gn/T/r58_t049_check_harness_xsf81z54/WrongGreeter.java --temp-parent /var/folders/9k/6lfnw65n03x8s31tm8zff6rr0000gn/T/r58_t049_check_harness_xsf81z54/temp_parent_b
+Return code: 1
+
+STDOUT:
+
+STDERR:
+[FAIL] category=gradle_failed: Gradle exited with code 1 (total=1, executed=1, passed=0, failed=1, errors=0, skipped=0).
+Command: ./gradlew --no-daemon test
+STDOUT:
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :compileTestJava
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :test FAILED
+
+GreeterTest > Say Hi! FAILED
+    org.opentest4j.AssertionFailedError: 
+    expected: "Hello, World!"
+     but was: "Hello, Wrong World!"
+        at java.base@21.0.13.1/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+        at java.base@21.0.13.1/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+        at app//GreeterTest.testThatGreeterReturnsTheCorrectGreeting(GreeterTest.java:11)
+3 actionable tasks: 3 executed
+
+STDERR:
+
+1 test completed, 1 failed
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':test'.
+> There were failing tests. See the report at: file:///private/var/folders/9k/6lfnw65n03x8s31tm8zff6rr0000gn/T/r58_t049_check_harness_xsf81z54/temp_parent_b/r58_t049_br337nse/hello-world/build/reports/tests/test/index.html
+
+* Try:
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 1s
+

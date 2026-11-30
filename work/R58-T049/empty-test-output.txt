@@ -1,0 +1,8 @@
+Selection mechanism: temporary build.gradle filter includeTestsMatching 'NonExistentGreeterTest*' with failOnNoMatchingTests = false
+Command: /Library/Developer/CommandLineTools/usr/bin/python3 /Users/akshatsharma/.gemini/antigravity/scratch/java-1/tools/course_checks/r58-t049.py --exercise-dir /var/folders/9k/6lfnw65n03x8s31tm8zff6rr0000gn/T/r58_t049_check_harness_xsf81z54/empty-hello-world --temp-parent /var/folders/9k/6lfnw65n03x8s31tm8zff6rr0000gn/T/r58_t049_check_harness_xsf81z54/temp_parent_c
+Return code: 1
+
+STDOUT:
+
+STDERR:
+[FAIL] category=missing_reports: No JUnit XML report files found in /var/folders/9k/6lfnw65n03x8s31tm8zff6rr0000gn/T/r58_t049_check_harness_xsf81z54/temp_parent_c/r58_t049_ggituoy6/empty-hello-world/build/test-results/test

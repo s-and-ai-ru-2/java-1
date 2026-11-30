@@ -1,0 +1,9 @@
+Command: /Library/Developer/CommandLineTools/usr/bin/python3 /Users/akshatsharma/.gemini/antigravity/scratch/java-1/tools/course_checks/r58-t049.py --temp-parent /var/folders/9k/6lfnw65n03x8s31tm8zff6rr0000gn/T/r58_t049_check_harness_xsf81z54/temp_parent_d
+Observed temp dir created before SIGINT: True
+Return code after SIGINT: 130
+Remaining temp entries: 0
+
+STDOUT:
+
+STDERR:
+[FAIL] category=interrupted: Runner interrupted by signal 2; child terminated and temp dir cleaned.

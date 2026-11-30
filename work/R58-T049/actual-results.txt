@@ -1,0 +1,29 @@
+{
+  "real_reference": {
+    "returncode": 0,
+    "total": 1,
+    "executed": 1,
+    "passed": 1,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "failing_reference": {
+    "returncode": 1,
+    "returncode_nonzero": true,
+    "failed_count_1_detected": true
+  },
+  "empty_test_selection": {
+    "returncode": 1,
+    "returncode_nonzero": true,
+    "zero_tests_detected": true
+  },
+  "interrupted_run": {
+    "returncode": 130,
+    "returncode_nonzero": true,
+    "saw_temp_dir": true,
+    "temp_cleaned": true
+  },
+  "hashes_unchanged": true,
+  "cleanup_verified": true
+}

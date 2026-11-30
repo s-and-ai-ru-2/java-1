@@ -1,0 +1,14 @@
+Repository root: /Users/akshatsharma/.gemini/antigravity/scratch/java-1
+Runner script: tools/course_checks/r58-t049.py
+Exercise directory: exercises/practice/hello-world
+Protected files:
+  - learner_solution: exercises/practice/hello-world/src/main/java/Greeter.java
+  - test_file: exercises/practice/hello-world/src/test/java/GreeterTest.java
+  - maintained_reference: exercises/practice/hello-world/.meta/src/reference/java/Greeter.java
+  - config_json: exercises/practice/hello-world/.meta/config.json
+
+Scenarios:
+  A. Real maintained reference (.meta/src/reference/java/Greeter.java)
+  B. Deliberately failing reference (compiles cleanly, returns 'Hello, Wrong World!')
+  C. Empty test selection (Gradle filter includeTestsMatching 'NonExistentGreeterTest*' with failOnNoMatchingTests=false)
+  D. Interrupted run (SIGINT sent while runner is active in temporary directory)

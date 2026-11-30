@@ -1,0 +1,30 @@
+Command: /Library/Developer/CommandLineTools/usr/bin/python3 /Users/akshatsharma/.gemini/antigravity/scratch/java-1/tools/course_checks/r58-t049.py --temp-parent /var/folders/9k/6lfnw65n03x8s31tm8zff6rr0000gn/T/r58_t049_check_harness_xsf81z54/temp_parent_a --json
+Return code: 0
+
+STDOUT:
+{
+  "status": "pass",
+  "exercise_dir": "/Users/akshatsharma/.gemini/antigravity/scratch/java-1/exercises/practice/hello-world",
+  "temp_dir": "/var/folders/9k/6lfnw65n03x8s31tm8zff6rr0000gn/T/r58_t049_check_harness_xsf81z54/temp_parent_a/r58_t049_xsuh54m6",
+  "command": [
+    "./gradlew",
+    "--no-daemon",
+    "test"
+  ],
+  "returncode": 0,
+  "summary": {
+    "report_files": [
+      "TEST-GreeterTest.xml"
+    ],
+    "total": 1,
+    "executed": 1,
+    "passed": 1,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "stdout": "To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.\nDaemon will be stopped at the end of the build \n> Task :compileJava\n> Task :processResources NO-SOURCE\n> Task :classes\n> Task :compileTestJava\n> Task :processTestResources NO-SOURCE\n> Task :testClasses\n\n> Task :test\n\nGreeterTest > Say Hi! PASSED\n\nBUILD SUCCESSFUL in 1s\n3 actionable tasks: 3 executed\nConsider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.0/userguide/configuration_cache_enabling.html\n",
+  "stderr": ""
+}
+
+STDERR:

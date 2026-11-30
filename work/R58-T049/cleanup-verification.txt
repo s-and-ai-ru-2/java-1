@@ -1,0 +1,4 @@
+Scenario A temp_parent=/var/folders/9k/6lfnw65n03x8s31tm8zff6rr0000gn/T/r58_t049_check_harness_xsf81z54/temp_parent_a remaining_entries=0 status=CLEAN
+Scenario B temp_parent=/var/folders/9k/6lfnw65n03x8s31tm8zff6rr0000gn/T/r58_t049_check_harness_xsf81z54/temp_parent_b remaining_entries=0 status=CLEAN
+Scenario C temp_parent=/var/folders/9k/6lfnw65n03x8s31tm8zff6rr0000gn/T/r58_t049_check_harness_xsf81z54/temp_parent_c remaining_entries=0 status=CLEAN
+Scenario D temp_parent=/var/folders/9k/6lfnw65n03x8s31tm8zff6rr0000gn/T/r58_t049_check_harness_xsf81z54/temp_parent_d saw_temp_dir=True remaining_entries=0 status=CLEAN
