@@ -11,12 +11,15 @@
 
 [17fc7296-2440-4ac4-ad7b-d07c321bc5a0]
 description = "testing for eggs allergy -> not allergic to anything"
+comment = "Included: covered by AllergiesTest.eggsNotAllergicToAnything; Allergies.isAllergicTo(Allergen.EGGS) evaluates (score & allergen.getScore()) != 0, so for score 0, (0 & 1) != 0 yields false, confirming the non-allergic baseline."
 
 [07ced27b-1da5-4c2e-8ae2-cb2791437546]
 description = "testing for eggs allergy -> allergic only to eggs"
+comment = "Included: covered by AllergiesTest.eggsAllergicOnlyToEggs; Allergies.isAllergicTo evaluates (score & allergen.getScore()) != 0, so for score 1, (1 & 1) != 0 yields true, matching Allergen.EGGS (score 1)."
 
 [5035b954-b6fa-4b9b-a487-dae69d8c5f96]
 description = "testing for eggs allergy -> allergic to eggs and something else"
+comment = "Included: covered by AllergiesTest.eggsAllergicToEggsAndSomethingElse; Allergies.isAllergicTo evaluates (score & allergen.getScore()) != 0, so for score 3, (3 & 1) != 0 yields true, verifying bitwise masking isolates Allergen.EGGS despite higher-order allergy flags."
 
 [64a6a83a-5723-4b5b-a896-663307403310]
 description = "testing for eggs allergy -> allergic to something, but not eggs"

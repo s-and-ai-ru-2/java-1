@@ -1,0 +1,291 @@
+{
+  "task": "R58-T021",
+  "exercise": "exercises/practice/allergies",
+  "timestamp_utc": "2026-11-30T14:19:15.466716+00:00",
+  "tool_versions": {
+    "python": "3.9.6",
+    "java": "openjdk version \"17.0.21.0.3\" 2026-10-24",
+    "gradle": "Gradle 9.5.0"
+  },
+  "resolved_config_paths": {
+    "solution": [
+      "src/main/java/Allergies.java"
+    ],
+    "test": [
+      "src/test/java/AllergiesTest.java"
+    ],
+    "example": [
+      ".meta/src/reference/java/Allergies.java"
+    ]
+  },
+  "learner_stub_status": {
+    "src/main/java/Allergies.java": "unsolved (throws UnsupportedOperationException)"
+  },
+  "tests_toml_summary": {
+    "before_counts": {
+      "total": 50,
+      "included": 50,
+      "excluded": 0
+    },
+    "after_counts": {
+      "total": 50,
+      "included": 50,
+      "excluded": 0
+    },
+    "rationales": {
+      "17fc7296-2440-4ac4-ad7b-d07c321bc5a0": {
+        "description": "testing for eggs allergy -> not allergic to anything",
+        "included": true,
+        "comment": "Included: covered by AllergiesTest.eggsNotAllergicToAnything; Allergies.isAllergicTo(Allergen.EGGS) evaluates (score & allergen.getScore()) != 0, so for score 0, (0 & 1) != 0 yields false, confirming the non-allergic baseline."
+      },
+      "07ced27b-1da5-4c2e-8ae2-cb2791437546": {
+        "description": "testing for eggs allergy -> allergic only to eggs",
+        "included": true,
+        "comment": "Included: covered by AllergiesTest.eggsAllergicOnlyToEggs; Allergies.isAllergicTo evaluates (score & allergen.getScore()) != 0, so for score 1, (1 & 1) != 0 yields true, matching Allergen.EGGS (score 1)."
+      },
+      "5035b954-b6fa-4b9b-a487-dae69d8c5f96": {
+        "description": "testing for eggs allergy -> allergic to eggs and something else",
+        "included": true,
+        "comment": "Included: covered by AllergiesTest.eggsAllergicToEggsAndSomethingElse; Allergies.isAllergicTo evaluates (score & allergen.getScore()) != 0, so for score 3, (3 & 1) != 0 yields true, verifying bitwise masking isolates Allergen.EGGS despite higher-order allergy flags."
+      }
+    }
+  },
+  "expected_vs_actual": {
+    "expected_included_cases": 50,
+    "actual_executed_cases": 50,
+    "expected_excluded_cases": 0,
+    "actual_skipped_cases": 0,
+    "actual_failures": 0,
+    "actual_errors": 0
+  },
+  "gradle_test_results": {
+    "gradlew_returncode": 0,
+    "total_tests": 50,
+    "executed_tests": 50,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0,
+    "named_cases_verified": {
+      "17fc7296-2440-4ac4-ad7b-d07c321bc5a0": {
+        "test_method": "eggsNotAllergicToAnything",
+        "display_name": "not allergic to anything",
+        "xml_testcase_name": "not allergic to anything",
+        "status": "passed"
+      },
+      "07ced27b-1da5-4c2e-8ae2-cb2791437546": {
+        "test_method": "eggsAllergicOnlyToEggs",
+        "display_name": "allergic only to eggs",
+        "xml_testcase_name": "allergic only to eggs",
+        "status": "passed"
+      },
+      "5035b954-b6fa-4b9b-a487-dae69d8c5f96": {
+        "test_method": "eggsAllergicToEggsAndSomethingElse",
+        "display_name": "allergic to eggs and something else",
+        "xml_testcase_name": "allergic to eggs and something else",
+        "status": "passed"
+      }
+    },
+    "all_cases": [
+      {
+        "name": "not allergic to anything",
+        "status": "passed"
+      },
+      {
+        "name": "allergic to everything",
+        "status": "passed"
+      },
+      {
+        "name": "no allergen score parts without highest valid score",
+        "status": "passed"
+      },
+      {
+        "name": "more than eggs but not peanuts",
+        "status": "passed"
+      },
+      {
+        "name": "no allergen score parts",
+        "status": "passed"
+      },
+      {
+        "name": "allergic to something, but not shellfish",
+        "status": "passed"
+      },
+      {
+        "name": "allergic to tomatoes and something else",
+        "status": "passed"
+      },
+      {
+        "name": "everything",
+        "status": "passed"
+      },
+      {
+        "name": "allergic to everything",
+        "status": "passed"
+      },
+      {
+        "name": "allergic to everything",
+        "status": "passed"
+      },
+      {
+        "name": "allergic to something, but not chocolate",
+        "status": "passed"
+      },
+      {
+        "name": "not allergic to anything",
+        "status": "passed"
+      },
+      {
+        "name": "not allergic to anything",
+        "status": "passed"
+      },
+      {
+        "name": "just peanuts",
+        "status": "passed"
+      },
+      {
+        "name": "allergic only to chocolate",
+        "status": "passed"
+      },
+      {
+        "name": "allergic to something, but not cats",
+        "status": "passed"
+      },
+      {
+        "name": "not allergic to anything",
+        "status": "passed"
+      },
+      {
+        "name": "allergic to peanuts and something else",
+        "status": "passed"
+      },
+      {
+        "name": "lots of stuff",
+        "status": "passed"
+      },
+      {
+        "name": "allergic to chocolate and something else",
+        "status": "passed"
+      },
+      {
+        "name": "allergic to something, but not eggs",
+        "status": "passed"
+      },
+      {
+        "name": "just strawberries",
+        "status": "passed"
+      },
+      {
+        "name": "allergic only to peanuts",
+        "status": "passed"
+      },
+      {
+        "name": "allergic to everything",
+        "status": "passed"
+      },
+      {
+        "name": "no allergies",
+        "status": "passed"
+      },
+      {
+        "name": "allergic only to strawberries",
+        "status": "passed"
+      },
+      {
+        "name": "allergic only to tomatoes",
+        "status": "passed"
+      },
+      {
+        "name": "not allergic to anything",
+        "status": "passed"
+      },
+      {
+        "name": "allergic to strawberries and something else",
+        "status": "passed"
+      },
+      {
+        "name": "allergic only to eggs",
+        "status": "passed"
+      },
+      {
+        "name": "allergic only to pollen",
+        "status": "passed"
+      },
+      {
+        "name": "allergic to cats and something else",
+        "status": "passed"
+      },
+      {
+        "name": "allergic to everything",
+        "status": "passed"
+      },
+      {
+        "name": "allergic to something, but not pollen",
+        "status": "passed"
+      },
+      {
+        "name": "allergic to something, but not peanuts",
+        "status": "passed"
+      },
+      {
+        "name": "just eggs",
+        "status": "passed"
+      },
+      {
+        "name": "not allergic to anything",
+        "status": "passed"
+      },
+      {
+        "name": "allergic to something, but not tomatoes",
+        "status": "passed"
+      },
+      {
+        "name": "allergic only to shellfish",
+        "status": "passed"
+      },
+      {
+        "name": "allergic to eggs and something else",
+        "status": "passed"
+      },
+      {
+        "name": "allergic to pollen and something else",
+        "status": "passed"
+      },
+      {
+        "name": "not allergic to anything",
+        "status": "passed"
+      },
+      {
+        "name": "not allergic to anything",
+        "status": "passed"
+      },
+      {
+        "name": "allergic to everything",
+        "status": "passed"
+      },
+      {
+        "name": "allergic to everything",
+        "status": "passed"
+      },
+      {
+        "name": "eggs and peanuts",
+        "status": "passed"
+      },
+      {
+        "name": "allergic to shellfish and something else",
+        "status": "passed"
+      },
+      {
+        "name": "allergic to something, but not strawberries",
+        "status": "passed"
+      },
+      {
+        "name": "allergic only to cats",
+        "status": "passed"
+      },
+      {
+        "name": "allergic to everything",
+        "status": "passed"
+      }
+    ]
+  }
+}
