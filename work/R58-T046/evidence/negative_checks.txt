@@ -1,0 +1,3 @@
+[PASS] Unsolved stub rejected with exit_code=1
+[PASS] Zero-test run rejected: ['[zero-test] Zero tests executed (total=0, skipped=0)', '[zero-test] Required test missing from report: two cards, one trick']
+[PASS] Non-zero child exit rejected: ['[nonzero-exit] Gradle exited with non-zero code 2']

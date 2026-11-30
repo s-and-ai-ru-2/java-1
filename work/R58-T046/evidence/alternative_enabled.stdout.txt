@@ -1,0 +1,70 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :compileTestJava
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :test
+
+CamiciaTest > Kleber 1999 SKIPPED
+
+CamiciaTest > Anderson 2013 SKIPPED
+
+CamiciaTest > random decks #1 SKIPPED
+
+CamiciaTest > random decks #2 SKIPPED
+
+CamiciaTest > Nessler 2012 SKIPPED
+
+CamiciaTest > Nessler 2021 SKIPPED
+
+CamiciaTest > Nessler 2022 SKIPPED
+
+CamiciaTest > opposite decks SKIPPED
+
+CamiciaTest > four cards, one trick SKIPPED
+
+CamiciaTest > the story is starting to get a bit complicated SKIPPED
+
+CamiciaTest > easy card combination, inverted decks SKIPPED
+
+CamiciaTest > the king beats ace SKIPPED
+
+CamiciaTest > the queen seduces the king SKIPPED
+
+CamiciaTest > mirrored decks SKIPPED
+
+CamiciaTest > the 10 just wants to put on a show SKIPPED
+
+CamiciaTest > Rucklidge 2014 SKIPPED
+
+CamiciaTest > Mann and Wu 2007 SKIPPED
+
+CamiciaTest > two tricks SKIPPED
+
+CamiciaTest > three cards, one trick SKIPPED
+
+CamiciaTest > more tricks SKIPPED
+
+CamiciaTest > simple loop with decks of 3 cards SKIPPED
+
+CamiciaTest > easy card combination SKIPPED
+
+CamiciaTest > two cards, one trick PASSED
+
+CamiciaTest > the ace reigns supreme SKIPPED
+
+CamiciaTest > simple loop with decks of 4 cards SKIPPED
+
+CamiciaTest > Casella 2024, first infinite game found SKIPPED
+
+CamiciaTest > Collins 2006 SKIPPED
+
+CamiciaTest > the jack betrays the queen SKIPPED
+
+BUILD SUCCESSFUL in 1s
+3 actionable tasks: 3 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.0/userguide/configuration_cache_enabling.html

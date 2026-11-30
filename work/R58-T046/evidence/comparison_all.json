@@ -1,0 +1,391 @@
+{
+  "mode": "all",
+  "required_tests": [
+    "Anderson 2013",
+    "Casella 2024, first infinite game found",
+    "Collins 2006",
+    "Kleber 1999",
+    "Mann and Wu 2007",
+    "Nessler 2012",
+    "Nessler 2021",
+    "Nessler 2022",
+    "Rucklidge 2014",
+    "easy card combination",
+    "easy card combination, inverted decks",
+    "four cards, one trick",
+    "mirrored decks",
+    "more tricks",
+    "opposite decks",
+    "random decks #1",
+    "random decks #2",
+    "simple loop with decks of 3 cards",
+    "simple loop with decks of 4 cards",
+    "the 10 just wants to put on a show",
+    "the ace reigns supreme",
+    "the jack betrays the queen",
+    "the king beats ace",
+    "the queen seduces the king",
+    "the story is starting to get a bit complicated",
+    "three cards, one trick",
+    "two cards, one trick",
+    "two tricks"
+  ],
+  "reference": {
+    "exit_code": 0,
+    "total": 28,
+    "executed": 28,
+    "passed": 28,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "cases": [
+      {
+        "classname": "CamiciaTest",
+        "name": "Kleber 1999",
+        "status": "passed",
+        "time_sec": 0.006
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "Anderson 2013",
+        "status": "passed",
+        "time_sec": 0.001
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "random decks #1",
+        "status": "passed",
+        "time_sec": 0.001
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "random decks #2",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "Nessler 2012",
+        "status": "passed",
+        "time_sec": 0.001
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "Nessler 2021",
+        "status": "passed",
+        "time_sec": 0.001
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "Nessler 2022",
+        "status": "passed",
+        "time_sec": 0.002
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "opposite decks",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "four cards, one trick",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "the story is starting to get a bit complicated",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "easy card combination, inverted decks",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "the king beats ace",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "the queen seduces the king",
+        "status": "passed",
+        "time_sec": 0.001
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "mirrored decks",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "the 10 just wants to put on a show",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "Rucklidge 2014",
+        "status": "passed",
+        "time_sec": 0.002
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "Mann and Wu 2007",
+        "status": "passed",
+        "time_sec": 0.001
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "two tricks",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "three cards, one trick",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "more tricks",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "simple loop with decks of 3 cards",
+        "status": "passed",
+        "time_sec": 0.001
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "easy card combination",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "two cards, one trick",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "the ace reigns supreme",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "simple loop with decks of 4 cards",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "Casella 2024, first infinite game found",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "Collins 2006",
+        "status": "passed",
+        "time_sec": 0.001
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "the jack betrays the queen",
+        "status": "passed",
+        "time_sec": 0.0
+      }
+    ]
+  },
+  "alternative": {
+    "exit_code": 0,
+    "total": 28,
+    "executed": 28,
+    "passed": 28,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "cases": [
+      {
+        "classname": "CamiciaTest",
+        "name": "Kleber 1999",
+        "status": "passed",
+        "time_sec": 0.005
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "Anderson 2013",
+        "status": "passed",
+        "time_sec": 0.001
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "random decks #1",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "random decks #2",
+        "status": "passed",
+        "time_sec": 0.001
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "Nessler 2012",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "Nessler 2021",
+        "status": "passed",
+        "time_sec": 0.001
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "Nessler 2022",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "opposite decks",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "four cards, one trick",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "the story is starting to get a bit complicated",
+        "status": "passed",
+        "time_sec": 0.001
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "easy card combination, inverted decks",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "the king beats ace",
+        "status": "passed",
+        "time_sec": 0.001
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "the queen seduces the king",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "mirrored decks",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "the 10 just wants to put on a show",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "Rucklidge 2014",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "Mann and Wu 2007",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "two tricks",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "three cards, one trick",
+        "status": "passed",
+        "time_sec": 0.001
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "more tricks",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "simple loop with decks of 3 cards",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "easy card combination",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "two cards, one trick",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "the ace reigns supreme",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "simple loop with decks of 4 cards",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "Casella 2024, first infinite game found",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "Collins 2006",
+        "status": "passed",
+        "time_sec": 0.0
+      },
+      {
+        "classname": "CamiciaTest",
+        "name": "the jack betrays the queen",
+        "status": "passed",
+        "time_sec": 0.0
+      }
+    ]
+  }
+}

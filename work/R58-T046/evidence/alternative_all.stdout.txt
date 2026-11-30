@@ -1,0 +1,70 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :compileTestJava
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :test
+
+CamiciaTest > Kleber 1999 PASSED
+
+CamiciaTest > Anderson 2013 PASSED
+
+CamiciaTest > random decks #1 PASSED
+
+CamiciaTest > random decks #2 PASSED
+
+CamiciaTest > Nessler 2012 PASSED
+
+CamiciaTest > Nessler 2021 PASSED
+
+CamiciaTest > Nessler 2022 PASSED
+
+CamiciaTest > opposite decks PASSED
+
+CamiciaTest > four cards, one trick PASSED
+
+CamiciaTest > the story is starting to get a bit complicated PASSED
+
+CamiciaTest > easy card combination, inverted decks PASSED
+
+CamiciaTest > the king beats ace PASSED
+
+CamiciaTest > the queen seduces the king PASSED
+
+CamiciaTest > mirrored decks PASSED
+
+CamiciaTest > the 10 just wants to put on a show PASSED
+
+CamiciaTest > Rucklidge 2014 PASSED
+
+CamiciaTest > Mann and Wu 2007 PASSED
+
+CamiciaTest > two tricks PASSED
+
+CamiciaTest > three cards, one trick PASSED
+
+CamiciaTest > more tricks PASSED
+
+CamiciaTest > simple loop with decks of 3 cards PASSED
+
+CamiciaTest > easy card combination PASSED
+
+CamiciaTest > two cards, one trick PASSED
+
+CamiciaTest > the ace reigns supreme PASSED
+
+CamiciaTest > simple loop with decks of 4 cards PASSED
+
+CamiciaTest > Casella 2024, first infinite game found PASSED
+
+CamiciaTest > Collins 2006 PASSED
+
+CamiciaTest > the jack betrays the queen PASSED
+
+BUILD SUCCESSFUL in 1s
+3 actionable tasks: 3 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.0/userguide/configuration_cache_enabling.html
