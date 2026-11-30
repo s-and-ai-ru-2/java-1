@@ -1,0 +1,124 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :compileTestJava
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :test
+
+ForthEvaluatorTest > errors if there is only one value on the stack PASSED
+
+ForthEvaluatorTest > addition and multiplication PASSED
+
+ForthEvaluatorTest > user-defined words are case-insensitive PASSED
+
+ForthEvaluatorTest > copies the second element if there are more than two PASSED
+
+ForthEvaluatorTest > copies the second element if there are only two PASSED
+
+ForthEvaluatorTest > errors if there is nothing on the stack PASSED
+
+ForthEvaluatorTest > errors if there is only one value on the stack PASSED
+
+ForthEvaluatorTest > more than two values on the stack PASSED
+
+ForthEvaluatorTest > can consist of built-in words PASSED
+
+ForthEvaluatorTest > errors if there is nothing on the stack PASSED
+
+ForthEvaluatorTest > errors if there is nothing on the stack PASSED
+
+ForthEvaluatorTest > removes the top value on the stack if it is the only one PASSED
+
+ForthEvaluatorTest > errors if there is nothing on the stack PASSED
+
+ForthEvaluatorTest > cannot redefine non-negative numbers PASSED
+
+ForthEvaluatorTest > can override other user-defined words PASSED
+
+ForthEvaluatorTest > can subtract two numbers PASSED
+
+ForthEvaluatorTest > performs integer division PASSED
+
+ForthEvaluatorTest > swaps the top two values on the stack if they are the only ones PASSED
+
+ForthEvaluatorTest > errors if there is only one value on the stack PASSED
+
+ForthEvaluatorTest > errors if there is only one value on the stack PASSED
+
+ForthEvaluatorTest > errors if there is only one value on the stack PASSED
+
+ForthEvaluatorTest > multiplication and addition PASSED
+
+ForthEvaluatorTest > addition and subtraction PASSED
+
+ForthEvaluatorTest > errors if there is nothing on the stack PASSED
+
+ForthEvaluatorTest > more than two values on the stack PASSED
+
+ForthEvaluatorTest > errors if there is nothing on the stack PASSED
+
+ForthEvaluatorTest > errors if there is only one value on the stack PASSED
+
+ForthEvaluatorTest > removes the top value on the stack if it is not the only one PASSED
+
+ForthEvaluatorTest > errors if there is nothing on the stack PASSED
+
+ForthEvaluatorTest > pushes negative numbers onto the stack PASSED
+
+ForthEvaluatorTest > can define word that uses word with the same name PASSED
+
+ForthEvaluatorTest > can multiply two numbers PASSED
+
+ForthEvaluatorTest > definitions are case-insensitive PASSED
+
+ForthEvaluatorTest > can divide two numbers PASSED
+
+ForthEvaluatorTest > more than two values on the stack PASSED
+
+ForthEvaluatorTest > can override built-in operators PASSED
+
+ForthEvaluatorTest > execute in the right order PASSED
+
+ForthEvaluatorTest > errors if dividing by zero PASSED
+
+ForthEvaluatorTest > OVER is case-insensitive PASSED
+
+ForthEvaluatorTest > cannot redefine negative numbers PASSED
+
+ForthEvaluatorTest > errors if executing a non-existent word PASSED
+
+ForthEvaluatorTest > swaps the top two values on the stack if they are not the only ones PASSED
+
+ForthEvaluatorTest > can override built-in words PASSED
+
+ForthEvaluatorTest > only defines locally PASSED
+
+ForthEvaluatorTest > multiplication and division PASSED
+
+ForthEvaluatorTest > can use different words with the same name PASSED
+
+ForthEvaluatorTest > numbers just get pushed onto the stack PASSED
+
+ForthEvaluatorTest > DUP is case-insensitive PASSED
+
+ForthEvaluatorTest > can add two numbers PASSED
+
+ForthEvaluatorTest > errors if there is nothing on the stack PASSED
+
+ForthEvaluatorTest > copies the top value on the stack PASSED
+
+ForthEvaluatorTest > DROP is case-insensitive PASSED
+
+ForthEvaluatorTest > more than two values on the stack PASSED
+
+ForthEvaluatorTest > SWAP is case-insensitive PASSED
+
+ForthEvaluatorTest > copies a value on the stack PASSED
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.0/userguide/configuration_cache_enabling.html

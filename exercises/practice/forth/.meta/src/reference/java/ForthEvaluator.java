@@ -4,6 +4,17 @@ import java.util.function.UnaryOperator;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
+/**
+ * Complexity Invariant:
+ * Time Complexity: O(N^2) where N is the total number of tokens in the input program.
+ * Token parsing takes O(N) regex splits. Stack operations (push, pop, peek on ArrayDeque)
+ * and built-in operation lookups execute in O(1) time per token. The evaluation loop consumes
+ * tokens from index 0 of an ArrayList (tokens.remove(0)), which shifts the remaining T
+ * elements at each step, yielding sum_{i=1}^N i = O(N^2) total token movements. Word expansion
+ * inserts replacement tokens at index 0, bounded by macro expansion depth.
+ * Space Complexity: O(N + U) auxiliary memory where N is the token list and value stack
+ * capacity and U is the space consumed by user-defined dictionary mappings in userOps.
+ */
 class ForthEvaluator {
 
     private static final Map<String, UnaryOperator<Deque<Integer>>> BUILT_IN_OPS

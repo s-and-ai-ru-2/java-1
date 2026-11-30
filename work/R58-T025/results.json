@@ -1,0 +1,54 @@
+{
+  "task": "R58-T025",
+  "exercise": "exercises/practice/forth",
+  "timestamp_utc": "2026-11-30T14:50:06.749590+00:00",
+  "status": "PASS",
+  "tool_versions": {
+    "python": "3.9.6",
+    "java": "openjdk version \"17.0.21.0.3\" 2026-10-24",
+    "gradle": "Gradle 9.5.0"
+  },
+  "complexity": {
+    "time_complexity": "O(N^2) where N is total token count, due to ArrayList.remove(0) shifts during evaluation",
+    "space_complexity": "O(N + U) auxiliary space for tokens list, values stack, and user-defined operators map"
+  },
+  "learner_stub_status": {
+    "src/main/java/ForthEvaluator.java": "unsolved (throws UnsupportedOperationException)"
+  },
+  "test_counts": {
+    "total_canonical_tests": 55,
+    "passed": 55,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "empirical_measurements": {
+    "size_10": {
+      "token_count": 10,
+      "expected_result": [
+        5
+      ],
+      "median_duration_ns": 234541,
+      "median_duration_ms": 0.2345,
+      "repetitions": 5
+    },
+    "size_100": {
+      "token_count": 100,
+      "expected_result": [
+        50
+      ],
+      "median_duration_ns": 612583,
+      "median_duration_ms": 0.6126,
+      "repetitions": 5
+    },
+    "size_1000": {
+      "token_count": 1000,
+      "expected_result": [
+        500
+      ],
+      "median_duration_ns": 1325666,
+      "median_duration_ms": 1.3257,
+      "repetitions": 5
+    }
+  }
+}
