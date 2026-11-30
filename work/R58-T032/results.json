@@ -1,0 +1,9 @@
+{
+  "exercise": "prism",
+  "task": "R58-T032",
+  "status": "PASS",
+  "anchored_cases": [
+    "testOnePrismOneHit"
+  ],
+  "course_check_exit_code": 0
+}
