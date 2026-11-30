@@ -1,0 +1,33 @@
+{
+  "task": "R58-T022",
+  "exercise": "exercises/practice/isbn-verifier",
+  "timestamp_utc": "2026-11-30T14:31:33.952544+00:00",
+  "status": "PASS",
+  "tool_versions": {
+    "python": "3.9.6",
+    "java": "openjdk version \"17.0.21.0.3\" 2026-10-24",
+    "gradle": "Gradle 9.5.0"
+  },
+  "anchored_cases": [
+    "validIsbnNumber",
+    "invalidIsbnCheckDigit",
+    "validIsbnNumberWithCheckDigitOfTen"
+  ],
+  "course_check_exit_code": 0,
+  "learner_stub_status": {
+    "src/main/java/IsbnVerifier.java": "unsolved (throws UnsupportedOperationException)"
+  },
+  "reproducibility": {
+    "two_generations_identical": true,
+    "timestamp_normalized": true,
+    "cases_dropped": 0
+  },
+  "test_counts": {
+    "total_canonical_in_tests_toml": 21,
+    "total_executed_and_passed": 22,
+    "track_specific_tests": 1,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  }
+}
