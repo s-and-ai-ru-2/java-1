@@ -1,0 +1,115 @@
+=== NORMAL SUITE (./gradlew test --no-daemon) ===
+return_code: 0
+--- stdout ---
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :compileTestJava
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :test
+
+SchoolTest > Grade is empty if no students in that grade SKIPPED
+
+SchoolTest > Adding students in multiple grades SKIPPED
+
+SchoolTest > Student not added to same grade in the roster more than once SKIPPED
+
+SchoolTest > Students are sorted by grades in the roster SKIPPED
+
+SchoolTest > Adding multiple students in the same grade in the roster SKIPPED
+
+SchoolTest > Cannot add student to same grade in the roster more than once SKIPPED
+
+SchoolTest > Student not added to multiple grades SKIPPED
+
+SchoolTest > Students in multiple grades are added to the roster SKIPPED
+
+SchoolTest > Add a student SKIPPED
+
+SchoolTest > Students are sorted by name in the roster SKIPPED
+
+SchoolTest > Grade is empty if no students in the roster SKIPPED
+
+SchoolTest > Student not added to multiple grades in the roster SKIPPED
+
+SchoolTest > Multiple students in the same grade are added to the roster SKIPPED
+
+SchoolTest > Roster is empty when no student is added PASSED
+
+SchoolTest > Student is added to the roster SKIPPED
+
+SchoolTest > Student not added to same grade more than once SKIPPED
+
+SchoolTest > Students are sorted by name in a grade SKIPPED
+
+SchoolTest > Cannot add same student to multiple grades in the roster SKIPPED
+
+SchoolTest > Students are sorted by grades and then by name in the roster SKIPPED
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.0/userguide/configuration_cache_enabling.html
+
+--- stderr ---
+
+=== ISOLATED SELECTED-CASE SUITE (./gradlew test --no-daemon) ===
+return_code: 0
+--- stdout ---
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :compileTestJava
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :test
+
+SchoolTest > Grade is empty if no students in that grade PASSED
+
+SchoolTest > Adding students in multiple grades SKIPPED
+
+SchoolTest > Student not added to same grade in the roster more than once SKIPPED
+
+SchoolTest > Students are sorted by grades in the roster SKIPPED
+
+SchoolTest > Adding multiple students in the same grade in the roster SKIPPED
+
+SchoolTest > Cannot add student to same grade in the roster more than once SKIPPED
+
+SchoolTest > Student not added to multiple grades SKIPPED
+
+SchoolTest > Students in multiple grades are added to the roster SKIPPED
+
+SchoolTest > Add a student SKIPPED
+
+SchoolTest > Students are sorted by name in the roster SKIPPED
+
+SchoolTest > Grade is empty if no students in the roster SKIPPED
+
+SchoolTest > Student not added to multiple grades in the roster SKIPPED
+
+SchoolTest > Multiple students in the same grade are added to the roster SKIPPED
+
+SchoolTest > Roster is empty when no student is added PASSED
+
+SchoolTest > Student is added to the roster SKIPPED
+
+SchoolTest > Student not added to same grade more than once SKIPPED
+
+SchoolTest > Students are sorted by name in a grade SKIPPED
+
+SchoolTest > Cannot add same student to multiple grades in the roster PASSED
+
+SchoolTest > Students are sorted by grades and then by name in the roster PASSED
+
+BUILD SUCCESSFUL in 1s
+3 actionable tasks: 3 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.0/userguide/configuration_cache_enabling.html
+
+--- stderr ---

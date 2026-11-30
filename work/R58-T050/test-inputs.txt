@@ -1,0 +1,25 @@
+Selected Case Inputs and Operations (from SchoolTest.java):
+
+[1] cannotAddSameStudentToMultipleGradesInTheRoster
+  assertThat(school.add("Blair", 2)).isTrue();
+  assertThat(school.add("James", 2)).isTrue();
+  assertThat(school.add("James", 3)).isFalse();
+  assertThat(school.add("Paul", 3)).isTrue();
+
+[2] studentsAreSortedByGradeAndThenByNameInTheRoster
+  school.add("Peter", 2);
+  school.add("Anna", 1);
+  school.add("Barb", 1);
+  school.add("Zoe", 2);
+  school.add("Alex", 2);
+  school.add("Jim", 3);
+  school.add("Charlie", 1);
+  assertThat(school.roster()).containsExactly("Anna", "Barb", "Charlie", "Alex", "Peter", "Zoe", "Jim");
+
+[3] gradeIsEmptyIfNoStudentsInThatGrade
+  school.add("Peter", 2);
+  school.add("Zoe", 2);
+  school.add("Alex", 2);
+  school.add("Jim", 3);
+  assertThat(school.grade(1)).isEmpty();
+

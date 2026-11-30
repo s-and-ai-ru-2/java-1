@@ -1,0 +1,19 @@
+Protected File SHA-256 Verification (before vs after):
+
+solution (exercises/practice/grade-school/src/main/java/School.java):
+  before: af700b032b6a61f820a9da94cece69deb0147b8d4c8467c76f2887928f5c8c5c
+  after:  af700b032b6a61f820a9da94cece69deb0147b8d4c8467c76f2887928f5c8c5c
+test (exercises/practice/grade-school/src/test/java/SchoolTest.java):
+  before: 3099429dfb249ab9dd1c2586b60c328b1eb8e246e6ce8363c8dada4a10061a0a
+  after:  3099429dfb249ab9dd1c2586b60c328b1eb8e246e6ce8363c8dada4a10061a0a
+tests_toml (exercises/practice/grade-school/.meta/tests.toml):
+  before: 8c839fc0ce4f3462f2ae525710b8b376c9f23a3d574ee63d8e409603f382638c
+  after:  8c839fc0ce4f3462f2ae525710b8b376c9f23a3d574ee63d8e409603f382638c
+reference (exercises/practice/grade-school/.meta/src/reference/java/School.java):
+  before: e56ee14e3c453bb0de69b84d45fc5afb59ba443993a02667e7e6059bd78dd688
+  after:  e56ee14e3c453bb0de69b84d45fc5afb59ba443993a02667e7e6059bd78dd688
+config (exercises/practice/grade-school/.meta/config.json):
+  before: 273fe8d8be65d64c0d9dc145a380fd3cd8bafb15e2eb97fab610df327f1e04d0
+  after:  273fe8d8be65d64c0d9dc145a380fd3cd8bafb15e2eb97fab610df327f1e04d0
+
+All protected files unchanged.

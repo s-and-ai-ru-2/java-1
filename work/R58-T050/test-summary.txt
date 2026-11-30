@@ -1,0 +1,3 @@
+Test Execution Summary (Temp Copies Only):
+Normal suite: rc=0, total=19, executed=1, passed=1, failed=0, errors=0, skipped=18
+Isolated selected-case suite: rc=0, total=19, executed=4, passed=4, failed=0, errors=0, skipped=15

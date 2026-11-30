@@ -1,0 +1,7 @@
+Expected Results:
+Normal suite (unmodified SchoolTest.java + reference School.java): rc=0, total=19, executed=1, passed=1, failures=0, errors=0, skipped=18
+Isolated selected-case suite (3 selected @Disabled removed in temp copy only + reference School.java): rc=0, total=19, executed=4, passed=4, failures=0, errors=0, skipped=15
+
+- cannotAddSameStudentToMultipleGradesInTheRoster: add("Blair", 2)->true; add("James", 2)->true; add("James", 3)->false; add("Paul", 3)->true
+- studentsAreSortedByGradeAndThenByNameInTheRoster: roster() -> ["Anna", "Barb", "Charlie", "Alex", "Peter", "Zoe", "Jim"]
+- gradeIsEmptyIfNoStudentsInThatGrade: grade(1) -> [] (empty list)

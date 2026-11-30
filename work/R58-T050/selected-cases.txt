@@ -1,0 +1,7 @@
+Selected Cases for R58-T050 (Grade School)
+Note: Issue #35 and prompt contained malformed placeholders ') @Test @DisplayName(; ) @Test @DisplayName(; ) @Test @DisplayName('.
+These three actual subtle contract cases were selected from SchoolTest.java and .meta/tests.toml:
+
+1. cannotAddSameStudentToMultipleGradesInTheRoster | @DisplayName("Cannot add same student to multiple grades in the roster") | UUID: 7df542f1-57ce-433c-b249-ff77028ec479
+2. studentsAreSortedByGradeAndThenByNameInTheRoster | @DisplayName("Students are sorted by grades and then by name in the roster") | UUID: 180a8ff9-5b94-43fc-9db1-d46b4a8c93b6
+3. gradeIsEmptyIfNoStudentsInThatGrade | @DisplayName("Grade is empty if no students in that grade") | UUID: 1e0cf06b-26e0-4526-af2d-a2e2df6a51d6

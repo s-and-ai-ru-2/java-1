@@ -1,0 +1,7 @@
+Actual Results:
+Normal suite: rc=0, total=19, executed=1, passed=1, failures=0, errors=0, skipped=18
+Isolated selected-case suite: rc=0, total=19, executed=4, passed=4, failures=0, errors=0, skipped=15
+
+- Cannot add same student to multiple grades in the roster: PASSED
+- Students are sorted by grades and then by name in the roster: PASSED
+- Grade is empty if no students in that grade: PASSED
